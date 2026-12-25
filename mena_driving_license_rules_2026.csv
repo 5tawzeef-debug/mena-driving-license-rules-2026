@@ -1,0 +1,12 @@
+iso2,country_en,country_ar,official_authority,min_age_private,theory_exam_questions,duration_minutes,pass_score_pct,estimated_fee_2026_local,exam_languages,verified_question_bank_size,practice_hub_url
+SA,Saudi Arabia,السعودية,General Department of Traffic (Muroor),18,30,30,75,435-2950 SAR (school + 10y license),ar;en;ur,1846,https://morortest.com/questions/sa
+AE,UAE,الإمارات,RTA Dubai / Abu Dhabi Traffic,18,35,30,80,3500-5500 AED (training + tests),ar;en;ur;te,501,https://morortest.com/questions/ae
+EG,Egypt,مصر,General Traffic Department (MOI),18,30,30,70,1140-1500 EGP (first-time private),ar,503,https://morortest.com/questions/eg
+JO,Jordan,الأردن,Drivers and Vehicles Licensing Dept (DVLD),18,30,30,70,100-200 JOD (incl. school + tests),ar;en,451,https://morortest.com/questions/jo
+DZ,Algeria,الجزائر,Ministry of Interior & Transport,18,30,30,70,34000 DZD (Category B official tariff),ar;fr,182,https://morortest.com/questions/dz
+MA,Morocco,المغرب,NARSA (National Road Safety Agency),18,40,30,80,2500-3500 MAD (school + exam),ar;fr,395,https://morortest.com/questions/ma
+TN,Tunisia,تونس,ATTT (Technical Agency for Land Transport),18,30,30,80,750-1200 TND (code + driving),ar;fr,450,https://morortest.com/questions/tn
+PS,Palestine,فلسطين,Ministry of Transport & Communications,18,30,30,83,1500-2500 ILS (lessons + theory),ar,2247,https://morortest.com/questions/ps
+LB,Lebanon,لبنان,Traffic Management Organization (TMO),18,30,30,80,25-50 USD (2M-4.5M LBP approx.),ar;fr;en,325,https://morortest.com/questions/lb
+QA,Qatar,قطر,General Directorate of Traffic (MOI),18,40,30,85,3000-4500 QAR (school + license),ar;en;ur,61,https://morortest.com/questions/qa
+TR,Turkey,تركيا,Ministry of National Education (MEB / e-Sinav),18,50,45,70,15000-22000 TRY (course + fees),tr;ar;en,422,https://morortest.com/questions/tr
