@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "2026 MENA & Arab World Driving License Fees, Exam Rules & Question Banks (11 Countries, AR+EN)"
+authors:
+  - name: "MororTest.com"
+url: "https://morortest.com/"
+repository-code: "https://github.com/5tawzeef-debug/mena-driving-license-rules-2026"
+license: CC-BY-4.0
+version: "2026"
+date-released: "2026-12-25"
