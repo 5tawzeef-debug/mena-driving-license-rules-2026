@@ -19,3 +19,7 @@ Open, structured **2026 driving license theory exam & fee benchmarks** across **
 
 ## License & Citation
 Released under **CC BY 4.0**. Attribution: `Source: MororTest.com — 2026 MENA Driving License Rules & Question Bank Dataset (https://morortest.com/)`.
+
+## Snapshot & freshness
+
+This repository is a **December 2026 snapshot** (snapshot/updated: December 2026), not a live feed. Figures may have changed since then — check the source site for current values: https://morortest.com/
